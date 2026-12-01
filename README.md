@@ -4,16 +4,22 @@ A Java-based Advanced Secure E-Auction Real Estate Portal featuring buyer and se
 
 **Project Name:** Advanced Secure E-Auction Based Real Estate Portal
 **Course:** Software Engineering  
- 
+
 **Project Type:** Java-Based Web Application  
 **Deliverable:** Working Software and Source Code
 
-# TEAM DETAILS
-**TEAM NAME:** KBM SQUAD 
-**MEMBER'S NAME**
-BINISH FATIMA
-KALSOOM NAME
-MARIA SOOMRO
+##  Team Members
+
+**Team Name:** KBN Squad
+
+| Team Member | Student ID |
+|---|---|
+| Kalsoom Naz | 023-25-0526 |
+| Binish Fatima | 023-24-0205 |
+| Maria Soomro | 023-25-0220 |
+
+All three members contributed to project development, documentation, testing, and presentation, with responsibilities distributed equally.
+
 ## 1. Project Overview
 
 The Advanced Secure E-Auction Based Real Estate Portal (EstateBid) is a web-based application designed to facilitate online real estate property listings and auctions.
@@ -257,19 +263,7 @@ The following features are not implemented in the current version:
 
 The application is intended for academic demonstration and has not been independently security-audited.
 
-## 12. Team Members
-
-**Team Name:** KBN Squad
-
-| Team Member | Student ID |
-|---|---|
-| Kalsoom Naz | 023-25-0526 |
-| Binish Fatima | 023-24-0205 |
-| Maria Soomro | 023-25-0220 |
-
-All three members contributed to project development, documentation, testing, and presentation, with responsibilities distributed equally.
-
-## 13. Project Documentation
+## 12. Project Documentation
 
 The complete project package includes:
 
@@ -280,7 +274,7 @@ The complete project package includes:
 - Individual Contribution Statement.
 - README Installation and Execution Guide.
 
-## 14. Conclusion
+## 13. Conclusion
 
 EstateBid provides a centralized web-based platform for managing real estate property listings and online auctions. By combining Java, JSP, Servlets, JDBC, and MySQL, the project demonstrates the practical implementation of software engineering concepts, database connectivity, role-based access, property management, and auction-based bidding.
 
